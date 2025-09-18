@@ -1,3 +1,5 @@
+import math
+
 class Areas:
     # TRIÁNGULO 
     def leer_triangulo(self):
@@ -23,3 +25,19 @@ class Areas:
 
     def mostrar_rectangulo(self, area):
         print(f"Área del rectángulo = {area}")
+
+
+
+    # CÍRCULO 
+    def leer_circulo(self):
+        radio = float(input("Radio del círculo: "))
+        return radio
+    def area_circulo(self, radio):
+        return math.pi * (radio ** 2)
+
+    def mostrar_circulo(self, area):
+        print(f"Área del círculo = {area}")
+
+
+
+  

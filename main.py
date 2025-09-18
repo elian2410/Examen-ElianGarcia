@@ -4,6 +4,7 @@ def menu():
     print("\n=== Calculadora de Áreas ===")
     print("1) Triángulo")
     print("2) Rectángulo")
+    print("3) Circulo")
     print("0) Salir")
 
 def main():
@@ -25,6 +26,11 @@ def main():
             ancho, alto = a.leer_rectangulo()
             area = a.area_rectangulo(ancho, alto)
             a.mostrar_rectangulo(area)
+
+        elif opcion == "3":
+            radio = a.leer_circulo()
+            area = a.area_circulo(radio)
+            a.mostrar_circulo(area)
 
         else:
             print("Opción no válida. Intenta de nuevo.")
